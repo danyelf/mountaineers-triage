@@ -1,0 +1,27 @@
+[project]
+name = "gmail-mountaineer-events"
+version = "0.1.0"
+description = "Gmail -> digest ingest helper for the mountaineers-trips workflow"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4",
+    "google-auth-oauthlib",
+    "google-api-python-client",
+    "pyyaml",
+    "requests",
+    "rich",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+extraPaths = ["scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["scripts/tests"]
+pythonpath = ["scripts"]

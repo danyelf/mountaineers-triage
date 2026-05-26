@@ -1,0 +1,21 @@
+# Mountaineers triage — user configuration.
+#
+# First-run: copy this file to `config.toml` and edit. The real file is
+# gitignored. See SETUP.md for end-to-end setup.
+
+# IANA timezone name. Used for all date math and Calendar event creation.
+# Defaults to Pacific Time since The Mountaineers is a Seattle org.
+local_tz = "America/Los_Angeles"
+
+# Calendars to consult (read-only) when looking for trip-date conflicts.
+# Writes always go to your primary calendar.
+#
+# To find a calendar ID: https://calendar.google.com → Settings → click the
+# calendar in the left sidebar → "Integrate calendar" → Calendar ID.
+secondary_read_calendars = [
+  # "abc123…@group.calendar.google.com",
+]
+
+# Gmail search query for per-trip "you've been added" notifications.
+# The default matches the standard Mountaineers notification subject.
+gmail_subject_query = 'subject:"New Mountaineers" subject:"Added"'
